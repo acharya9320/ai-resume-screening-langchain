@@ -6,7 +6,10 @@ This project is an AI-powered Resume Screening System built using LangChain and 
 It evaluates resumes based on a given job description and provides:
 - Skill extraction
 - Matching analysis
-- Score (0–100)
+- ## Scoring Logic
+- Skills match → 50%
+- Experience → 30%
+- Tools → 20%         
 - Explanation
 
 ---
